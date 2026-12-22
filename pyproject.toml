@@ -1,0 +1,16 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="seat-renewal-guard"
+version="0.1.0"
+description="Offline seat and renewal ledger audit for small digital-subscription sellers and teams"
+readme="README.md"
+requires-python=">=3.9"
+license={text="MIT"}
+authors=[{name="Abu Samet Ibna Haque"}]
+dependencies=[]
+[project.scripts]
+seat-renewal-guard="seat_renewal_guard.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
