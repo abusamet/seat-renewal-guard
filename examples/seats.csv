@@ -1,0 +1,7 @@
+seat_id,product,plan,customer_name,phone,account_id,seat_label,account_seats,start_date,end_date,duration_days,warranty_end,price_bdt,paid_bdt,cost_bdt,status,auto_renew,channel
+S-001,StreamPlus,Premium 1 screen,Rahim Uddin,01711000001,ACC-A,Profile 1,4,2026-11-25,2026-12-25,,2026-12-25,300,300,180,active,no,messenger
+S-002,StreamPlus,Premium 1 screen,Karim Sheikh,01711000002,ACC-A,Profile 2,4,2026-11-20,2026-12-20,,2026-12-20,300,300,180,active,no,whatsapp
+S-003,MusicPro,Family seat,Fatema Begum,01711000003,ACC-B,Seat 1,6,2026-12-01,,30,2026-12-31,250,200,120,active,yes,messenger
+S-004,DesignSuite,Team seat,Tanvir Hasan,01711000004,ACC-C,Seat 1,2,2026-12-10,2027-01-09,,2027-01-09,900,900,600,active,yes,website
+S-005,StreamPlus,Premium 1 screen,Nusrat Jahan,01711000005,ACC-A,Profile 1,4,2026-12-15,2027-01-14,,2027-01-14,300,300,180,active,no,messenger
+S-006,CloudDrive,2TB seat,Arif Chowdhury,01711000006,ACC-D,Seat 1,1,2026-10-01,2026-11-01,,2026-11-01,500,500,350,cancelled,no,website
